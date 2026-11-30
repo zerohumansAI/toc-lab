@@ -1,0 +1,11 @@
+name: gate
+on:
+  push:
+    branches:
+      - 'mergify/merge-queue/**'
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: slow gate
+        run: sleep 45
