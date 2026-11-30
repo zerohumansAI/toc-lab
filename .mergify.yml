@@ -1,0 +1,9 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base = main
+    merge_conditions:
+      - check-success = gate
+    speculative_checks: 1
+    batch_size: 1
+    merge_method: merge
